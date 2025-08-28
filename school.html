@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Folks </title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="icon" type="image/png" href="assests/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body>
+    <section class="complete-school-section">
+        <div class="complete-school-banner">
+  <div class="complete-school-image">
+    <img src="assests/school.jpg" alt="Little Folks - The Complete School" />
+  </div>
+  </div>
+<section class="complete-school-section">
+ <div class="complete-school-content">
+    <h2>The Complete School</h2>
+
+    <p>How can we deliver a school that fulfills the vision of our founders? At Little Folks School, our aim goes beyond academic instruction—we strive to create a complete and meaningful school experience. Our focus is to nurture well-rounded individuals: joyful, expressive, intellectually curious, and emotionally confident.</p>
+
+    <h3>A Thoughtfully Designed Curriculum</h3>
+    <p>At Little Folks, we believe that children deserve a broad and deep education. Our curriculum includes a wide range of subjects—blending core academics with personal growth and creativity.</p>
+    <ul>
+      <li>Students engage with English and Urdu Literature to strengthen expression and comprehension.</li>
+      <li>Mathematics is taught with a focus on logic and real-world application.</li>
+      <li>A strong emphasis is placed on spoken and written communication to build confident learners.</li>
+      <li>We prioritize emotional and social development in early years.</li>
+    </ul>
+
+    <h3>Built Around the Child</h3>
+    <p>Our educational approach is rooted in child development. As students mature, the curriculum naturally grows in structure and challenge—helping them become independent thinkers, self-motivated learners, and confident individuals.</p>
+
+    <h3>A Living School Life</h3>
+    <p>Learning at Little Folks extends beyond the classroom.</p>
+    <ul>
+      <li>Students participate in sports, performances, debates, and creative writing.</li>
+      <li>Annual events like plays, reading challenges, and exhibitions are part of school life.</li>
+      <li>We value free-play equally for imagination and social learning.</li>
+    </ul>
+
+    <h3>Campus and Capability</h3>
+    <p>Little Folks School is located in Karachi’s peaceful residential area. The campus offers:</p>
+    <ul>
+      <li>Safe, secure environment for pickup and drop-off</li>
+      <li>Outdoor play areas, age-appropriate classrooms, and reading zones</li>
+      <li>Art corners, performance spaces, and digital tools</li>
+    </ul>
+
+    <h3>A Natural Outcome</h3>
+    <p>At Little Folks, academic success is a byproduct of deep learning and joyful engagement. Our students perform well and grow into confident, ethical contributors to society.</p>
+
+    <h3>Confident, Kind, Capable</h3>
+    <p>We develop not just achievers—but kind, thoughtful, cooperative individuals who are ready to lead with empathy and purpose.</p>
+  </div>
+</section>
+ 
+  <div class="card-wrapper">
+
+<div class="card-container" data-card="campus">
+  <div class="person-card">
+    <i class="fas fa-university fa-2x icon-style"></i>
+    <h3>Campus</h3>
+
+    <div class="card-detail">
+      <img src="assests/CAMPUS.jpg" alt="Campus Image" class="card-img">
+      <p>Little Folks School has a secure, purpose-built campus located in a peaceful area.</p>
+    </div>
+  </div>
+</div>
+
+
+
+  <div class="card-container" data-card="sports">
+    <div class="person-card">
+      <i class="fas fa-futbol fa-2x icon-style"></i>
+      <h3>Sports</h3>
+      <div class="card-detail">
+           <img src="assests/SPORTS.jpg" alt="Campus Image" class="card-img">
+        <p>We emphasize physical development through coached sports.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-container" data-card="speeches">
+    <div class="person-card">
+      <i class="fas fa-microphone-alt fa-2x icon-style"></i>
+      <h3>Speeches & Debates</h3>
+      <div class="card-detail">
+           <img src="assests/speech.jpeg" alt="Campus Image" class="card-img">
+        <p>Students grow confident through stage, recitation, and debate programs.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-container" data-card="academics">
+    <div class="person-card">
+      <i class="fas fa-book fa-2x icon-style"></i>
+      <h3>Academics</h3>
+      <div class="card-detail">
+           <img src="assests/acadmics.jpeg" alt="Campus Image" class="card-img">
+        <p>Our academic model includes math, literature, science, and social-emotional learning.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-container" data-card="special">
+    <div class="person-card">
+      <i class="fas fa-hand-holding-heart fa-2x icon-style"></i>
+      <h3>Special Needs</h3>
+      <div class="card-detail">
+           <img src="assests/specialneedx.jpeg" alt="Campus Image" class="card-img">
+        <p>We provide personalized support to neurodiverse and special needs children.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+ <footer class="footer">
+    <p>&copy; 2025 <strong>Little Folks School, Karachi</strong>. All rights reserved.</p>
+    <p><strong>Binish Noor 310590 (9to11)</strong></p>
+    <p>Contact us: <a href="mailto:info@littlefolks.edu.pk">info@littlefolks.edu.pk</a></p>
+  </footer>
+<script>
+  const cards = document.querySelectorAll(".person-card");
+
+  cards.forEach(card => {
+    card.addEventListener("click", () => {
+      const isActive = card.classList.contains("active");
+
+      
+      cards.forEach(c => {
+        c.classList.remove("active");
+        c.classList.remove("hide");
+      });
+
+      if (!isActive) {
+        
+        card.classList.add("active");
+
+        cards.forEach(c => {
+          if (c !== card) {
+            c.classList.add("hide");
+          }
+        });
+      }
+    });
+  });
+  
+</script>
+
+
+
+
+</body>
+</html>
